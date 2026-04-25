@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SENATI - Página Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #005bea, #00c6fb);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* NAV */
+        nav {
+            background-color: #003f88;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            display: block;
+        }
+
+        nav a:hover {
+            background-color: #005bea;
+        }
+
+        /* HERO */
+        .hero {
+            background: url('https://picsum.photos/1200/400') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        /* CONTENT */
+        .container {
+            padding: 30px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            flex: 1 1 calc(33% - 20px);
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #005bea;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #003f88;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .card {
+                flex: 1 1 100%;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SENATI</h1>
+    <p>Formación Profesional Tecnológica</p>
+    <h1>SENATI - Plataforma Web</h1>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Carreras</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+    <h1>Bienvenido a SENATI</h1>
+    <p>Prepárate para el futuro con educación de calidad</p>
+</section>
+
+<div class="container">
+    <h2 style="text-align:center; color:#003f88;">Nuestras Carreras</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Ingeniería de Software</h3>
+            <p>Aprende programación, desarrollo web y aplicaciones modernas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mecánica Automotriz</h3>
+            <p>Especialízate en mantenimiento y reparación de vehículos.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electrotecnia</h3>
+            <p>Domina sistemas eléctricos industriales y residenciales.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 SENATI - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
